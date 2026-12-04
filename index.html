@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Will You Love Me? 💗</title>
+  <meta name="description" content="A cute little romantic question made just for you." />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>"
+  />
+
+  <!-- Google Fonts: Pacifico, Quicksand, Nunito, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@600;700;800&family=Pacifico&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-landing">
+  <!-- Decorative Floating Hearts & Sparkles Background -->
+  <div class="floating-bg" id="floatingBg" aria-hidden="true"></div>
+
+  <!-- Main Centered Card -->
+  <main class="landing-wrapper" id="landingWrapper">
+    <section class="landing-card" aria-labelledby="mainQuestion">
+      <div class="sparkle-badge" aria-hidden="true">✨ A tiny question for you ✨</div>
+
+      <!-- Cute Animated Character Stage -->
+      <div class="gif-stage" id="gifStage">
+        <img
+          id="characterGif"
+          class="character-gif"
+          src="assets/gifs/happy.gif"
+          alt="Cute animated character smiling and holding a pink heart"
+          width="220"
+          height="200"
+        />
+      </div>
+
+      <!-- Main Question & Romantic Subtitle -->
+      <h1 class="main-question" id="mainQuestion">Will you love me? 🥺</h1>
+      <p class="greeting-subtitle" id="greetingSubtitle">
+        Hey you! I have a little question for you...
+      </p>
+
+      <!-- Interactive YES & NO Buttons -->
+      <div class="button-stage" id="buttonStage">
+        <button
+          type="button"
+          id="yesBtn"
+          class="btn btn-yes"
+          data-step="0"
+          aria-label="Yes, I will love you"
+        >
+          <span class="btn-label">YES! ❤️</span>
+        </button>
+
+        <button
+          type="button"
+          id="noBtn"
+          class="btn btn-no"
+          aria-label="No"
+        >
+          <span class="btn-label">NO 😿</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Celebration Overlay (Triggered when YES is clicked) -->
+  <div
+    class="celebration-overlay"
+    id="celebrationOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="celebrationHeading"
+    hidden
+  >
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+    <div class="celebration-card">
+      <img
+        id="celebrationGif"
+        class="celebration-gif"
+        src="assets/gifs/celebration.gif"
+        alt="Cute animated character jumping with joy surrounded by confetti and hearts"
+        width="220"
+        height="200"
+      />
+      <h2 class="celebration-heading" id="celebrationHeading">
+        YAYYYYY! YOU SAID YES! 💗
+      </h2>
+      <p class="celebration-subtext" id="celebrationSubtext">
+        Opening your special surprises... ✨
+      </p>
+    </div>
+  </div>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>

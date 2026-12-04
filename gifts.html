@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Three Little Surprises for You 💗</title>
+  <meta name="description" content="Three romantic gifts prepared just for you." />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>"
+  />
+
+  <!-- Google Fonts: Pacifico, Quicksand, Nunito, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@600;700;800&family=Pacifico&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-gifts">
+  <!-- Decorative Floating Hearts & Sparkles Background -->
+  <div class="floating-bg" id="floatingBg" aria-hidden="true"></div>
+
+  <main class="gifts-container">
+    <header class="gifts-header">
+      <div class="sparkle-badge" aria-hidden="true">🎀 Specially wrapped for you 🎀</div>
+      <h1 class="gifts-title">YAY! I HAVE THREE LITTLE SURPRISES FOR YOU! 💗</h1>
+      <p class="gifts-subtitle">
+        I prepared these just for you. I hope they make you smile.
+      </p>
+    </header>
+
+    <!-- Three Interactive Gift Cards -->
+    <section class="gifts-grid" aria-label="Your three surprises">
+      <!-- Gift 1: Our Little Memories -->
+      <article class="gift-card gift-card--photos">
+        <div class="gift-card-media">
+          <img
+            src="assets/images/gift-photo.png"
+            alt="Cute pastel gift box filled with polaroid photos and an instant camera"
+            width="220"
+            height="220"
+          />
+        </div>
+        <span class="gift-tag">Photos 📸</span>
+        <h2 class="gift-card-title">Our Little Memories</h2>
+        <p class="gift-card-desc">
+          A collection of moments I want to keep forever.
+        </p>
+        <button
+          type="button"
+          class="btn btn-gift"
+          data-open-modal="galleryModal"
+          aria-label="Open Gift 1: Our Little Memories photo gallery"
+        >
+          Open Photos 📸
+        </button>
+      </article>
+
+      <!-- Gift 2: A Song for Us -->
+      <article class="gift-card gift-card--music">
+        <div class="gift-card-media">
+          <img
+            src="assets/images/gift-music.png"
+            alt="Cute pastel vinyl record player with headphones and floating musical notes"
+            width="220"
+            height="220"
+          />
+        </div>
+        <span class="gift-tag">Music 🎵</span>
+        <h2 class="gift-card-title">A Song for Us</h2>
+        <p class="gift-card-desc">
+          Every time I hear this, it reminds me of you.
+        </p>
+        <button
+          type="button"
+          class="btn btn-gift"
+          data-open-modal="musicModal"
+          aria-label="Open Gift 2: A Song for Us music player"
+        >
+          Listen Now 🎵
+        </button>
+      </article>
+
+      <!-- Gift 3: A Little Letter for You -->
+      <article class="gift-card gift-card--letter">
+        <div class="gift-card-media">
+          <img
+            src="assets/images/gift-letter.png"
+            alt="Cute pastel love letter envelope sealed with a pink heart"
+            width="220"
+            height="220"
+          />
+        </div>
+        <span class="gift-tag">Letter 💌</span>
+        <h2 class="gift-card-title">A Little Letter for You</h2>
+        <p class="gift-card-desc">
+          Something I want you to read.
+        </p>
+        <button
+          type="button"
+          class="btn btn-gift"
+          data-open-modal="letterModal"
+          aria-label="Open Gift 3: A Little Letter for You"
+        >
+          Read Letter 💌
+        </button>
+      </article>
+    </section>
+
+    <footer class="gifts-footer">
+      <a href="index.html" class="back-link">← Ask me again 🥺💗</a>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       MODAL 1: PHOTO GALLERY ("Our Little Memories")
+       ===================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="galleryModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="galleryModalTitle"
+    hidden
+  >
+    <div class="modal-panel modal-panel--wide">
+      <button
+        type="button"
+        class="modal-close"
+        data-close-modal
+        aria-label="Close photo gallery"
+      >
+        ✕
+      </button>
+
+      <div class="modal-header">
+        <h2 class="modal-title" id="galleryModalTitle">Our Little Memories 📸</h2>
+        <p class="modal-subtitle">
+          Click any picture to view it up close.
+        </p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Populated dynamically by js/gifts.js -->
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal>
+          Back to Surprises 🎀
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Viewer for Enlarged Gallery Images -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Enlarged memory viewer"
+    hidden
+  >
+    <button
+      type="button"
+      class="lightbox-close"
+      id="lightboxClose"
+      aria-label="Close enlarged photo"
+    >
+      ✕
+    </button>
+
+    <button
+      type="button"
+      class="lightbox-nav lightbox-nav--prev"
+      id="lightboxPrev"
+      aria-label="Previous photo"
+    >
+      ‹
+    </button>
+
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <span id="lightboxCaptionText"></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+
+    <button
+      type="button"
+      class="lightbox-nav lightbox-nav--next"
+      id="lightboxNext"
+      aria-label="Next photo"
+    >
+      ›
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: EMBEDDED MUSIC PLAYER ("Last Night on Earth")
+       ===================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="musicModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="musicModalTitle"
+    hidden
+  >
+    <div class="modal-panel modal-panel--music">
+      <button
+        type="button"
+        class="modal-close"
+        data-close-modal
+        aria-label="Close music player"
+      >
+        ✕
+      </button>
+
+      <div class="modal-header">
+        <h2 class="modal-title" id="musicModalTitle">A Song for Us 🎵</h2>
+        <p class="modal-subtitle">
+          Every time I hear this, it reminds me of you.
+        </p>
+      </div>
+
+      <div class="player-card player-card--embed" id="playerCard">
+        <div class="embed-track-header">
+          <div class="embed-cover-wrap">
+            <div class="embed-vinyl-mini" aria-hidden="true"></div>
+            <img
+              id="albumArt"
+              class="embed-cover"
+              src="assets/images/album-art.png"
+              alt="Green Day 21st Century Breakdown album cover for Last Night on Earth"
+              width="84"
+              height="84"
+            />
+          </div>
+          <div class="embed-track-meta">
+            <span class="embed-pill">Now Dedicated to You 💗</span>
+            <h3 class="song-title" id="songTitle">Last Night on Earth</h3>
+            <p class="song-artist" id="songArtist">Green Day • 21st Century Breakdown ✨</p>
+          </div>
+        </div>
+
+        <!-- Embedded Spotify Player Frame -->
+        <div class="embed-frame embed-frame--spotify">
+          <iframe
+            id="musicEmbed"
+            title="Spotify Embed: Last Night on Earth - Green Day"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="embed-footer-row">
+          <span class="embed-hint">Press play above &amp; enjoy our song 🎶</span>
+          <div class="embed-links">
+            <a
+              id="spotifyExternalLink"
+              class="embed-fallback-link"
+              href="https://open.spotify.com/track/5TpPSTItCwtZ8Sltr3vdzm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Spotify ↗
+            </a>
+            <a
+              id="musicExternalLink"
+              class="embed-fallback-link"
+              href="https://www.youtube.com/watch?v=xg_Y7Or_hWM"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              YouTube ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal>
+          Back to Surprises 🎀
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: ANIMATED ENVELOPE & LOVE LETTER ("A Little Letter for You")
+       ===================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="letterModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="letterModalTitle"
+    hidden
+  >
+    <div class="modal-panel modal-panel--letter">
+      <button
+        type="button"
+        class="modal-close"
+        data-close-modal
+        aria-label="Close love letter"
+      >
+        ✕
+      </button>
+
+      <div class="modal-header">
+        <h2 class="modal-title" id="letterModalTitle">A Little Letter for You 💌</h2>
+        <p class="modal-subtitle" id="letterPromptText">
+          Tap the heart seal to open your letter ✨
+        </p>
+      </div>
+
+      <!-- Subtle floating hearts inside the letter modal -->
+      <div class="letter-sparkles" id="letterSparkles" aria-hidden="true"></div>
+
+      <!-- Interactive Envelope Stage -->
+      <div class="envelope-stage" id="envelopeStage">
+        <div
+          class="envelope"
+          id="envelope"
+          role="button"
+          tabindex="0"
+          aria-expanded="false"
+          aria-label="Open the love letter envelope"
+        >
+          <div class="envelope-back"></div>
+          <div class="envelope-paper-preview">
+            <span>For You 💗</span>
+          </div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal" aria-hidden="true">💗</div>
+        </div>
+
+        <button type="button" class="btn btn-gift" id="openEnvelopeBtn">
+          Open Envelope 💌
+        </button>
+      </div>
+
+      <!-- Revealed Handwritten Love Letter -->
+      <article class="love-letter" id="loveLetter" hidden>
+        <div class="letter-paper">
+          <div class="letter-deco-top" aria-hidden="true">✿ 💗 ✿</div>
+          <p class="letter-salutation" id="letterSalutation"></p>
+          <div class="letter-body" id="letterBody"></div>
+          <p class="letter-signoff" id="letterSignoff"></p>
+          <p class="letter-signature" id="letterSignature"></p>
+        </div>
+      </article>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" data-close-modal>
+          Close Letter &amp; Return 💗
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/gifts.js"></script>
+</body>
+</html>
