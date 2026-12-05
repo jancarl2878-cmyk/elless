@@ -1,17 +1,16 @@
-# Will You Love Me? 💗
+# Will You Love Me? ✨🌙
 
-A cute, romantic, interactive static website built with HTML5, CSS3, and Vanilla JavaScript — ready for **GitHub Pages**.
+A romantic, interactive static website designed as a **Starry Midnight Scrapbook & Candlelight Love Notes** keepsake — built with HTML5, CSS3, and Vanilla JavaScript, ready for **GitHub Pages**.
 
 ## Project Structure
 
-- `index.html` — Landing page ("Will you love me? 🥺") with progressive YES button growth and reactive GIFs
-- `gifts.html` — Three interactive surprises ("Our Little Memories", "A Song for Us", "A Little Letter for You")
-- `css/style.css` — Pastel romantic styling, animations, and responsive mobile/desktop layout
-- `js/landing.js` — Landing page greetings, NO-click reaction sequence, and celebration transition
-- `js/gifts.js` — Photo gallery + lightbox, HTML5 audio player, and animated love letter envelope
-- `assets/gifs/` — Cute animated reaction GIFs (`happy.gif`, `confused.gif`, `pout.gif`, `begging.gif`, `crying.gif`, `heartbroken.gif`, `pleading.gif`, `determined.gif`, `celebration.gif`)
-- `assets/images/` — Gift card illustrations (`gift-photo.png`, `gift-music.png`, `gift-letter.png`), `album-art.png`, and `memories/`
-- `assets/music/` — Place your audio file here as `our-song.mp3`
+- `index.html` — Starry midnight landing page ("Will you love me? 🥺") with taped Polaroid Starlight Bunny GIFs, progressive YES button growth, and shooting-star celebration
+- `gifts.html` — Midnight Keepsake Shelf with three distinct surprises: Taped Polaroid Stack, Twilight Vinyl Sleeve, and Wax-Sealed Parchment Folder
+- `css/style.css` — Midnight sky & parchment styling (`#141022`–`#23193A`, `#FFF6EA`, `#FFD27D`, `#FF6B93`, `#C9B6FF`), `Fraunces` / `Plus Jakarta Sans` / `Nunito` / `Caveat` typography, animations, and responsive mobile/desktop layout
+- `js/landing.js` — Starfield/firefly generator, `LANDING_CONFIG` NO-click sequence, progressive YES growth, and shooting-star celebration transition
+- `js/gifts.js` — `GIFTS_CONFIG`, wide Polaroid scrapbook gallery + Lightbox, Spotify embedded music keepsake (`"Last Night on Earth"`), and 3D wax-sealed envelope love letter
+- `assets/gifs/` — Cute animated Starlight Bunny reaction GIFs (`happy.gif`, `confused.gif`, `pout.gif`, `begging.gif`, `crying.gif`, `heartbroken.gif`, `pleading.gif`, `determined.gif`, `celebration.gif`)
+- `assets/images/` — `album-art.png` and `memories/` photos
 
 ## How to Customize
 

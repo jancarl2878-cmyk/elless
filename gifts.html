@@ -3,116 +3,171 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Three Little Surprises for You 💗</title>
-  <meta name="description" content="Three romantic gifts prepared just for you." />
+  <title>Yay! You Said Yes! ✨🌙</title>
+  <meta name="description" content="Three little midnight surprises prepared just for you." />
   <link
     rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>"
   />
 
-  <!-- Google Fonts: Pacifico, Quicksand, Nunito, Caveat -->
+  <!-- Google Fonts: Fraunces, Plus Jakarta Sans, Nunito, Caveat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@600;700;800&family=Pacifico&family=Quicksand:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet"
   />
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body class="page-gifts">
-  <!-- Decorative Floating Hearts & Sparkles Background -->
+  <!-- Floating Pastel Hearts & Sparkles Background -->
   <div class="floating-bg" id="floatingBg" aria-hidden="true"></div>
 
-  <main class="gifts-container">
-    <header class="gifts-header">
-      <div class="sparkle-badge" aria-hidden="true">🎀 Specially wrapped for you 🎀</div>
-      <h1 class="gifts-title">YAY! I HAVE THREE LITTLE SURPRISES FOR YOU! 💗</h1>
-      <p class="gifts-subtitle">
-        I prepared these just for you. I hope they make you smile.
+  <main class="gifts-stage">
+    <!-- TOP SECTION: Cute Animated Character + Main Heading + Subtitle -->
+    <header class="gifts-hero">
+      <div class="hero-gif-medallion" aria-hidden="true">
+        <img
+          src="assets/gifs/happy.gif"
+          alt=""
+          width="110"
+          height="100"
+        />
+      </div>
+
+      <span class="hero-pill" aria-hidden="true">🌙 Three midnight gifts for you ✨</span>
+      <h1 class="gifts-hero-title">YAY! YOU SAID YES! 💗</h1>
+      <p class="gifts-hero-subtitle">
+        I prepared three little surprises just for you.
       </p>
     </header>
 
-    <!-- Three Interactive Gift Cards -->
-    <section class="gifts-grid" aria-label="Your three surprises">
-      <!-- Gift 1: Our Little Memories -->
-      <article class="gift-card gift-card--photos">
-        <div class="gift-card-media">
-          <img
-            src="assets/images/gift-photo.png"
-            alt="Cute pastel gift box filled with polaroid photos and an instant camera"
-            width="220"
-            height="220"
-          />
-        </div>
-        <span class="gift-tag">Photos 📸</span>
-        <h2 class="gift-card-title">Our Little Memories</h2>
-        <p class="gift-card-desc">
-          A collection of moments I want to keep forever.
-        </p>
-        <button
-          type="button"
-          class="btn btn-gift"
-          data-open-modal="galleryModal"
-          aria-label="Open Gift 1: Our Little Memories photo gallery"
-        >
-          Open Photos 📸
-        </button>
-      </article>
+    <!-- MIDDLE SECTION: Three Horizontally Aligned Interactive Gift Icons -->
+    <section class="gifts-row" aria-label="Choose a surprise gift">
+      <!-- Gift 1: Our Pictures -->
+      <button
+        type="button"
+        class="gift-medallion gift-medallion--photos"
+        data-open-modal="galleryModal"
+        aria-label="Open Gift: Our Pictures photo gallery"
+      >
+        <span class="gift-orb" aria-hidden="true">
+          <span class="orb-sparkle orb-sparkle--a">✨</span>
+          <span class="orb-sparkle orb-sparkle--b">💗</span>
+          <span class="orb-sparkle orb-sparkle--c">✦</span>
+          <!-- Cute Ribboned Gift Box with Polaroid Photos SVG -->
+          <svg class="gift-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Polaroids peeking out -->
+            <rect x="33" y="20" width="32" height="36" rx="4" transform="rotate(-11 33 20)" fill="#FFFFFF" stroke="#E75480" stroke-width="2.2"/>
+            <rect x="37" y="24" width="22" height="20" rx="2" transform="rotate(-11 37 24)" fill="#FFD6E5"/>
+            <rect x="57" y="16" width="32" height="36" rx="4" transform="rotate(9 57 16)" fill="#FFFFFF" stroke="#E75480" stroke-width="2.2"/>
+            <rect x="61" y="21" width="22" height="20" rx="2" transform="rotate(9 61 21)" fill="#EADCF8"/>
+            <!-- Gift Box Base -->
+            <rect x="24" y="54" width="72" height="46" rx="10" fill="#FFB8D0" stroke="#7A3E52" stroke-width="2.6"/>
+            <!-- Box Lid -->
+            <rect x="19" y="44" width="82" height="16" rx="7" fill="#FF9EBF" stroke="#7A3E52" stroke-width="2.6"/>
+            <!-- Vertical Ribbon -->
+            <rect x="53" y="44" width="14" height="56" fill="#E75480" stroke="#7A3E52" stroke-width="2.2"/>
+            <!-- Cute Bow Loops -->
+            <path d="M58 44C47 32 36 36 40 44C42 48 53 46 58 44Z" fill="#E75480" stroke="#7A3E52" stroke-width="2.2"/>
+            <path d="M62 44C73 32 84 36 80 44C78 48 67 46 62 44Z" fill="#E75480" stroke="#7A3E52" stroke-width="2.2"/>
+            <circle cx="60" cy="44" r="5" fill="#FFF9F2" stroke="#7A3E52" stroke-width="2.2"/>
+          </svg>
+        </span>
 
-      <!-- Gift 2: A Song for Us -->
-      <article class="gift-card gift-card--music">
-        <div class="gift-card-media">
-          <img
-            src="assets/images/gift-music.png"
-            alt="Cute pastel vinyl record player with headphones and floating musical notes"
-            width="220"
-            height="220"
-          />
-        </div>
-        <span class="gift-tag">Music 🎵</span>
-        <h2 class="gift-card-title">A Song for Us</h2>
-        <p class="gift-card-desc">
-          Every time I hear this, it reminds me of you.
-        </p>
-        <button
-          type="button"
-          class="btn btn-gift"
-          data-open-modal="musicModal"
-          aria-label="Open Gift 2: A Song for Us music player"
-        >
-          Listen Now 🎵
-        </button>
-      </article>
+        <span class="gift-medallion-title">Our Pictures 📸</span>
+        <span class="gift-medallion-desc">
+          Sweet moments I want to keep forever.
+        </span>
+        <span class="gift-medallion-cta" aria-hidden="true">Open Gift ✨</span>
+      </button>
 
-      <!-- Gift 3: A Little Letter for You -->
-      <article class="gift-card gift-card--letter">
-        <div class="gift-card-media">
-          <img
-            src="assets/images/gift-letter.png"
-            alt="Cute pastel love letter envelope sealed with a pink heart"
-            width="220"
-            height="220"
-          />
-        </div>
-        <span class="gift-tag">Letter 💌</span>
-        <h2 class="gift-card-title">A Little Letter for You</h2>
-        <p class="gift-card-desc">
-          Something I want you to read.
-        </p>
-        <button
-          type="button"
-          class="btn btn-gift"
-          data-open-modal="letterModal"
-          aria-label="Open Gift 3: A Little Letter for You"
-        >
-          Read Letter 💌
-        </button>
-      </article>
+      <!-- Gift 2: The Song That Reminds Me of Us -->
+      <button
+        type="button"
+        class="gift-medallion gift-medallion--music"
+        data-open-modal="musicModal"
+        aria-label="Open Gift: The Song That Reminds Me of Us music player"
+      >
+        <span class="gift-orb" aria-hidden="true">
+          <span class="orb-sparkle orb-sparkle--a">🎵</span>
+          <span class="orb-sparkle orb-sparkle--b">💜</span>
+          <span class="orb-sparkle orb-sparkle--c">✨</span>
+          <!-- Cute Ribboned Gift Box with Vinyl & Music Notes SVG -->
+          <svg class="gift-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Vinyl disc peeking out -->
+            <circle cx="60" cy="44" r="24" fill="#4A2E38" stroke="#7A3E52" stroke-width="2.4"/>
+            <circle cx="60" cy="44" r="10" fill="#EADCF8"/>
+            <circle cx="60" cy="44" r="3.5" fill="#E75480"/>
+            <!-- Music Note -->
+            <path d="M84 19V35M84 19L95 16V31" stroke="#E75480" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="80.5" cy="35" r="4" fill="#E75480"/>
+            <circle cx="91.5" cy="31.5" r="4" fill="#E75480"/>
+            <!-- Gift Box Base -->
+            <rect x="24" y="54" width="72" height="46" rx="10" fill="#DCC7F5" stroke="#7A3E52" stroke-width="2.6"/>
+            <!-- Box Lid -->
+            <rect x="19" y="44" width="82" height="16" rx="7" fill="#CBB0EE" stroke="#7A3E52" stroke-width="2.6"/>
+            <!-- Vertical Ribbon -->
+            <rect x="53" y="44" width="14" height="56" fill="#F48FB1" stroke="#7A3E52" stroke-width="2.2"/>
+            <!-- Cute Bow Loops -->
+            <path d="M58 44C47 32 36 36 40 44C42 48 53 46 58 44Z" fill="#F48FB1" stroke="#7A3E52" stroke-width="2.2"/>
+            <path d="M62 44C73 32 84 36 80 44C78 48 67 46 62 44Z" fill="#F48FB1" stroke="#7A3E52" stroke-width="2.2"/>
+            <circle cx="60" cy="44" r="5" fill="#FFF9F2" stroke="#7A3E52" stroke-width="2.2"/>
+          </svg>
+        </span>
+
+        <span class="gift-medallion-title">A Song for Us 🎵</span>
+        <span class="gift-medallion-desc">
+          Every time I hear it, I think of you.
+        </span>
+        <span class="gift-medallion-cta" aria-hidden="true">Listen Now 🎶</span>
+      </button>
+
+      <!-- Gift 3: A Letter for You -->
+      <button
+        type="button"
+        class="gift-medallion gift-medallion--letter"
+        data-open-modal="letterModal"
+        aria-label="Open Gift: A Letter for You"
+      >
+        <span class="gift-orb" aria-hidden="true">
+          <span class="orb-sparkle orb-sparkle--a">💌</span>
+          <span class="orb-sparkle orb-sparkle--b">✨</span>
+          <span class="orb-sparkle orb-sparkle--c">💗</span>
+          <!-- Cute Ribboned Gift Box with Sealed Love Letter SVG -->
+          <svg class="gift-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Letter peeking out -->
+            <rect x="34" y="20" width="52" height="38" rx="6" fill="#FFF9F2" stroke="#7A3E52" stroke-width="2.4"/>
+            <path d="M35 23L60 40L85 23" stroke="#E75480" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M60 36C57.5 32.5 52.5 33.5 52.5 37.5C52.5 41 60 45.5 60 45.5C60 45.5 67.5 41 67.5 37.5C67.5 33.5 62.5 32.5 60 36Z" fill="#E75480"/>
+            <!-- Gift Box Base -->
+            <rect x="24" y="54" width="72" height="46" rx="10" fill="#FFE6D6" stroke="#7A3E52" stroke-width="2.6"/>
+            <!-- Box Lid -->
+            <rect x="19" y="44" width="82" height="16" rx="7" fill="#FFD1DE" stroke="#7A3E52" stroke-width="2.6"/>
+            <!-- Vertical Ribbon -->
+            <rect x="53" y="44" width="14" height="56" fill="#E75480" stroke="#7A3E52" stroke-width="2.2"/>
+            <!-- Cute Bow Loops -->
+            <path d="M58 44C47 32 36 36 40 44C42 48 53 46 58 44Z" fill="#E75480" stroke="#7A3E52" stroke-width="2.2"/>
+            <path d="M62 44C73 32 84 36 80 44C78 48 67 46 62 44Z" fill="#E75480" stroke="#7A3E52" stroke-width="2.2"/>
+            <circle cx="60" cy="44" r="5" fill="#FFF9F2" stroke="#7A3E52" stroke-width="2.2"/>
+          </svg>
+        </span>
+
+        <span class="gift-medallion-title">A Letter for You 💌</span>
+        <span class="gift-medallion-desc">
+          Words straight from my heart to yours.
+        </span>
+        <span class="gift-medallion-cta" aria-hidden="true">Read Letter 💗</span>
+      </button>
     </section>
 
-    <footer class="gifts-footer">
-      <a href="index.html" class="back-link">← Ask me again 🥺💗</a>
+    <!-- BOTTOM SECTION: Romantic Closing Note + Back Link -->
+    <footer class="gifts-bottom">
+      <p class="gifts-closing-note">
+        ✦ Click each little gift box whenever you're ready — made under the stars with all my love ✦
+      </p>
+      <a href="index.html" class="back-link">← Ask me again 🌙</a>
     </footer>
   </main>
 
@@ -140,7 +195,7 @@
       <div class="modal-header">
         <h2 class="modal-title" id="galleryModalTitle">Our Little Memories 📸</h2>
         <p class="modal-subtitle">
-          Click any picture to view it up close.
+          Click any picture below to open it bigger &amp; read the story behind it ✨
         </p>
       </div>
 
@@ -189,6 +244,10 @@
         <span id="lightboxCaptionText"></span>
         <span class="lightbox-counter" id="lightboxCounter"></span>
       </figcaption>
+      <div class="lightbox-note" id="lightboxNoteBox">
+        <span class="lightbox-note-label">💭 What I remember from this day</span>
+        <p class="lightbox-note-text" id="lightboxNoteText"></p>
+      </div>
     </figure>
 
     <button
@@ -236,16 +295,16 @@
             <img
               id="albumArt"
               class="embed-cover"
-              src="assets/images/album-art.png"
-              alt="Green Day 21st Century Breakdown album cover for Last Night on Earth"
+              src="assets/images/kanibalismo-cover.jpg"
+              alt="Pag-Ibig ay Kanibalismo II by fitterkarma cover art"
               width="84"
               height="84"
             />
           </div>
           <div class="embed-track-meta">
             <span class="embed-pill">Now Dedicated to You 💗</span>
-            <h3 class="song-title" id="songTitle">Last Night on Earth</h3>
-            <p class="song-artist" id="songArtist">Green Day • 21st Century Breakdown ✨</p>
+            <h3 class="song-title" id="songTitle">Pag-Ibig ay Kanibalismo II</h3>
+            <p class="song-artist" id="songArtist">fitterkarma • Kanibalismo 🎶</p>
           </div>
         </div>
 
@@ -253,7 +312,7 @@
         <div class="embed-frame embed-frame--spotify">
           <iframe
             id="musicEmbed"
-            title="Spotify Embed: Last Night on Earth - Green Day"
+            title="Spotify Embed: Pag-Ibig ay Kanibalismo II - fitterkarma"
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
             allowfullscreen
           ></iframe>
@@ -265,7 +324,7 @@
             <a
               id="spotifyExternalLink"
               class="embed-fallback-link"
-              href="https://open.spotify.com/track/5TpPSTItCwtZ8Sltr3vdzm"
+              href="https://open.spotify.com/track/410fyfFghBsxNu45LiNJ24"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -274,13 +333,19 @@
             <a
               id="musicExternalLink"
               class="embed-fallback-link"
-              href="https://www.youtube.com/watch?v=xg_Y7Or_hWM"
+              href="https://www.youtube.com/results?search_query=Pag-Ibig+ay+Kanibalismo+II+fitterkarma"
               target="_blank"
               rel="noopener noreferrer"
             >
               YouTube ↗
             </a>
           </div>
+        </div>
+
+        <!-- Why I Chose This Song Note -->
+        <div class="song-story-card" id="songStoryCard">
+          <span class="song-story-label" id="songWhyTitle">💭 Why I chose this song for you</span>
+          <p class="song-story-text" id="songWhyText"></p>
         </div>
       </div>
 
@@ -293,7 +358,7 @@
   </div>
 
   <!-- =====================================================================
-       MODAL 3: ANIMATED ENVELOPE & LOVE LETTER ("A Little Letter for You")
+       MODAL 3: ANIMATED ENVELOPE & HANDWRITTEN LOVE LETTER
        ===================================================================== -->
   <div
     class="modal-backdrop"
@@ -323,32 +388,88 @@
       <!-- Subtle floating hearts inside the letter modal -->
       <div class="letter-sparkles" id="letterSparkles" aria-hidden="true"></div>
 
-      <!-- Interactive Envelope Stage -->
+      <!-- Interactive Dual Envelope Stage -->
       <div class="envelope-stage" id="envelopeStage">
-        <div
-          class="envelope"
-          id="envelope"
-          role="button"
-          tabindex="0"
-          aria-expanded="false"
-          aria-label="Open the love letter envelope"
-        >
-          <div class="envelope-back"></div>
-          <div class="envelope-paper-preview">
-            <span>For You 💗</span>
-          </div>
-          <div class="envelope-pocket"></div>
-          <div class="envelope-flap"></div>
-          <div class="wax-seal" aria-hidden="true">💗</div>
-        </div>
+        <div class="envelope-duo">
+          <div class="envelope-slot">
+            <div
+              class="envelope"
+              id="envelope1"
+              data-envelope-index="0"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-label="Open first love letter envelope for Elle"
+            >
+              <div class="envelope-back"></div>
+              <div class="envelope-paper-preview">
+                <span>For my Elle 💗</span>
+              </div>
+              <div class="envelope-pocket"></div>
+              <div class="envelope-flap"></div>
+              <div class="wax-seal" aria-hidden="true">💗</div>
+            </div>
 
-        <button type="button" class="btn btn-gift" id="openEnvelopeBtn">
-          Open Envelope 💌
-        </button>
+            <button
+              type="button"
+              class="btn btn-gift"
+              id="openEnvelopeBtn"
+              data-envelope-index="0"
+            >
+              Open Letter 1 💌
+            </button>
+          </div>
+
+          <div class="envelope-slot">
+            <div
+              class="envelope envelope--second"
+              id="envelope2"
+              data-envelope-index="1"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-label="Open second heart-to-heart envelope for Elle"
+            >
+              <div class="envelope-back"></div>
+              <div class="envelope-paper-preview">
+                <span>Read this too 🤍</span>
+              </div>
+              <div class="envelope-pocket"></div>
+              <div class="envelope-flap"></div>
+              <div class="wax-seal" aria-hidden="true">🤍</div>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-gift"
+              id="openEnvelopeBtn2"
+              data-envelope-index="1"
+            >
+              Open Letter 2 💌
+            </button>
+          </div>
+        </div>
       </div>
 
       <!-- Revealed Handwritten Love Letter -->
       <article class="love-letter" id="loveLetter" hidden>
+        <div class="letter-nav-row">
+          <button
+            type="button"
+            class="btn btn-secondary btn-letter-nav"
+            id="backToEnvelopesBtn"
+          >
+            ← Both Envelopes
+          </button>
+          <button
+            type="button"
+            class="btn btn-gift btn-letter-nav"
+            id="switchEnvelopeBtn"
+          >
+            Open Letter 2 💌
+          </button>
+        </div>
+
         <div class="letter-paper">
           <div class="letter-deco-top" aria-hidden="true">✿ 💗 ✿</div>
           <p class="letter-salutation" id="letterSalutation"></p>

@@ -87,6 +87,7 @@ const LANDING_CONFIG = {
 document.addEventListener('DOMContentLoaded', () => {
   const floatingBg = document.getElementById('floatingBg');
   const landingWrapper = document.getElementById('landingWrapper');
+  const landingSpread = document.getElementById('landingSpread');
   const characterGif = document.getElementById('characterGif');
   const mainQuestion = document.getElementById('mainQuestion');
   const greetingSubtitle = document.getElementById('greetingSubtitle');
@@ -109,9 +110,9 @@ document.addEventListener('DOMContentLoaded', () => {
     ...LANDING_CONFIG.noSequence.map((step) => step.gif),
   ]);
 
-  // Spawn soft floating background hearts & sparkles
+  // Spawn starry midnight sky: twinkling stars, fireflies, and glowing hearts
   if (!prefersReducedMotion && floatingBg) {
-    createFloatingParticles(floatingBg, 18);
+    createMidnightSky(floatingBg, 28, 14);
   }
 
   // Handle NO button clicks
@@ -133,6 +134,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // 3. Progressively grow YES button (step 1 .. 8)
     const growthStep = Math.min(noClicks, 8);
     yesBtn.dataset.step = String(growthStep);
+    if (landingSpread && growthStep >= 6) {
+      landingSpread.classList.add('is-giant-mode');
+    }
 
     // Update YES label slightly at later stages for extra charm
     const yesLabelSpan = yesBtn.querySelector('.btn-label');
@@ -220,38 +224,63 @@ function preloadImages(urls) {
 }
 
 /**
- * Generates gentle floating hearts and sparkles in the background.
+ * Populates the starry midnight background with twinkling stars, fireflies, and floating hearts.
  */
-function createFloatingParticles(container, count) {
-  const symbols = ['💗', '💖', '💕', '✨', '🌸', '🩷'];
-  for (let i = 0; i < count; i++) {
-    const span = document.createElement('span');
-    span.className = 'floating-particle';
-    span.textContent = symbols[i % symbols.length];
+function createMidnightSky(container, starCount, floatCount) {
+  const starSymbols = ['✦', '✧', '·', '⋆'];
+  for (let i = 0; i < starCount; i++) {
+    const star = document.createElement('span');
+    star.className = 'sky-star';
+    star.textContent = starSymbols[i % starSymbols.length];
+    star.style.left = `${(Math.random() * 98).toFixed(2)}%`;
+    star.style.top = `${(Math.random() * 92).toFixed(2)}%`;
+    star.style.fontSize = `${(0.65 + Math.random() * 0.75).toFixed(2)}rem`;
+    star.style.animationDuration = `${(1.8 + Math.random() * 2.8).toFixed(2)}s`;
+    star.style.animationDelay = `${(Math.random() * -3).toFixed(2)}s`;
+    container.appendChild(star);
+  }
+
+  const symbols = ['💗', '✨', '🌙', '💫', '🩷'];
+  for (let i = 0; i < floatCount; i++) {
+    const el = document.createElement('span');
+    if (i % 2 === 0) {
+      el.className = 'firefly';
+    } else {
+      el.className = 'floating-particle';
+      el.textContent = symbols[i % symbols.length];
+      el.style.fontSize = `${(0.85 + Math.random() * 0.75).toFixed(2)}rem`;
+    }
 
     const left = Math.random() * 100;
     const duration = 9 + Math.random() * 9;
     const delay = Math.random() * -14;
-    const size = 0.85 + Math.random() * 0.95;
-    const drift = (Math.random() - 0.5) * 70;
+    const drift = (Math.random() - 0.5) * 80;
     const rot = (Math.random() - 0.5) * 60;
 
-    span.style.left = `${left.toFixed(2)}%`;
-    span.style.fontSize = `${size.toFixed(2)}rem`;
-    span.style.animationDuration = `${duration.toFixed(2)}s`;
-    span.style.animationDelay = `${delay.toFixed(2)}s`;
-    span.style.setProperty('--drift', `${drift.toFixed(0)}px`);
-    span.style.setProperty('--rot', `${rot.toFixed(0)}deg`);
+    el.style.left = `${left.toFixed(2)}%`;
+    el.style.animationDuration = `${duration.toFixed(2)}s`;
+    el.style.animationDelay = `${delay.toFixed(2)}s`;
+    el.style.setProperty('--drift', `${drift.toFixed(0)}px`);
+    el.style.setProperty('--rot', `${rot.toFixed(0)}deg`);
 
-    container.appendChild(span);
+    container.appendChild(el);
   }
 }
 
 /**
- * Launches celebratory hearts & pastel confetti pieces on YES click.
+ * Launches celebratory shooting stars, glowing hearts & confetti pieces on YES click.
  */
 function launchConfetti(container, count) {
-  const items = ['💗', '💖', '✨', '🌸', '🎉', '💕', '🩷', '⭐'];
+  for (let s = 0; s < 5; s++) {
+    const shoot = document.createElement('span');
+    shoot.className = 'shooting-star';
+    shoot.style.left = `${(25 + Math.random() * 70).toFixed(1)}%`;
+    shoot.style.top = `${(5 + Math.random() * 35).toFixed(1)}%`;
+    shoot.style.animationDelay = `${(s * 0.28).toFixed(2)}s`;
+    container.appendChild(shoot);
+  }
+
+  const items = ['💗', '✨', '🌙', '⭐', '🎉', '💖', '💫'];
   for (let i = 0; i < count; i++) {
     const piece = document.createElement('span');
     piece.className = 'confetti-piece';
